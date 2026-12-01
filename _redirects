@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves directory index files natively.
+# No rewrite or redirect rules are needed, and none are added, to avoid redirect loops.
